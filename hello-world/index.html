@@ -13,18 +13,18 @@
       <h1>Hello, World in six languages</h1>
       <p class="muted">The same program in each language, with its output.</p>
 
-      <!-- Rust -->
+      <h2>Rust</h2>
       <section class="window" aria-label="Rust">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.rs</span></div>
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.rs</span><button class="copy" type="button">Copy</button></div>
         <pre><code>fn main() {
     println!("Hello, World!");
 }</code></pre>
-        <div class="output"><pre><span class="label">Output (rustc, run on Ubuntu)</span>Hello, World!</pre></div>
+        <div class="output"><pre><span class="label">Output (rustc, run on Linux)</span>Hello, World!</pre></div>
       </section>
 
-      <!-- Go -->
+      <h2>Go</h2>
       <section class="window" aria-label="Go">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.go</span></div>
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.go</span><button class="copy" type="button">Copy</button></div>
         <pre><code>package main
 
 import "fmt"
@@ -32,31 +32,48 @@ import "fmt"
 func main() {
     fmt.Println("Hello, World!")
 }</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet (Go is not installed on this machine)</pre></div>
+        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
       </section>
 
-      <!-- Python -->
+      <h2>Python</h2>
       <section class="window" aria-label="Python">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.py</span></div>
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.py</span><button class="copy" type="button">Copy</button></div>
         <pre><code>print("Hello, World!")</code></pre>
-        <div class="output"><pre><span class="label">Output (python3, run on Ubuntu)</span>Hello, World!</pre></div>
+        <div class="output"><pre><span class="label">Output (python3, run on Linux)</span>Hello, World!</pre></div>
       </section>
 
-      <!-- C# -->
+      <h2>C#</h2>
       <section class="window" aria-label="C#">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Program.cs</span></div>
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Program.cs</span><button class="copy" type="button">Copy</button></div>
         <pre><code>System.Console.WriteLine("Hello, World!");</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet (dotnet is not installed on this machine)</pre></div>
+        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
       </section>
 
-      <!-- PowerShell -->
+      <h2>PowerShell</h2>
       <section class="window" aria-label="PowerShell">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.ps1</span></div>
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.ps1</span><button class="copy" type="button">Copy</button></div>
         <pre><code>Write-Output "Hello, World!"</code></pre>
-        <div class="output"><pre><span class="label">Output (pwsh, run on Ubuntu)</span>Hello, World!</pre></div>
+        <div class="output"><pre><span class="label">Output (pwsh, run on Linux)</span>Hello, World!</pre></div>
       </section>
 
-      <p class="note">Test article for the layout. Output is captured by hand from the machine it was run on.</p>
+      <p class="note">Test article for the layout. Output was captured by hand from a Linux machine.</p>
     </main>
+    <script>
+      document.querySelectorAll('.window .copy').forEach(function (button) {
+        button.addEventListener('click', function () {
+          var code = button.closest('.window').querySelector('pre code');
+          var text = code ? code.textContent : '';
+          var done = function () {
+            button.textContent = 'Copied';
+            setTimeout(function () { button.textContent = 'Copy'; }, 1500);
+          };
+          try {
+            navigator.clipboard.writeText(text).then(done, function () {});
+          } catch (e) {
+            // Clipboard not available; leave the button unchanged.
+          }
+        });
+      });
+    </script>
   </body>
 </html>
