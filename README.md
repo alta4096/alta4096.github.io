@@ -1,2 +1,2 @@
-# alta4096.github.io
+# Blog
 Another blog from Internet

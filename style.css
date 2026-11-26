@@ -1,0 +1,121 @@
+:root {
+  --bg: #f6f7f9;
+  --text: #1d2026;
+  --muted: #5b6270;
+  --panel: #1e1f24;
+  --panel-bar: #2b2d33;
+  --code: #e6e8ee;
+  --output: #9be38f;
+  --accent: #2f6fdd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111318;
+    --text: #e6e8ee;
+    --muted: #9aa1b0;
+    --panel: #0b0c0f;
+    --panel-bar: #1c1e24;
+    --code: #e6e8ee;
+    --output: #9be38f;
+    --accent: #7aa7ff;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #111318;
+  --text: #e6e8ee;
+  --muted: #9aa1b0;
+  --panel: #0b0c0f;
+  --panel-bar: #1c1e24;
+  --code: #e6e8ee;
+  --output: #9be38f;
+  --accent: #7aa7ff;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 16px;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 0 64px;
+}
+
+a { color: var(--accent); }
+
+.muted { color: var(--muted); }
+
+/* Code "window" panels */
+.window {
+  background: var(--panel);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 24px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.window-bar {
+  background: var(--panel-bar);
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.window-bar .dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.dot.r { background: #ff5f57; }
+.dot.y { background: #febc2e; }
+.dot.g { background: #28c840; }
+
+.window-bar .title {
+  margin-left: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.window pre {
+  margin: 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.92rem;
+  color: var(--code);
+}
+
+.window .output {
+  border-top: 1px solid var(--panel-bar);
+  color: var(--output);
+}
+
+.window .output .label {
+  color: var(--muted);
+  display: block;
+  font-size: 0.8rem;
+  margin-bottom: 4px;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+ul.posts {
+  list-style: none;
+  padding: 0;
+}
+ul.posts li {
+  margin: 16px 0;
+}

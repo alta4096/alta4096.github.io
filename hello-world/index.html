@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Hello, World in Rust, Go, Python, C# and PowerShell.">
+    <title>Hello, World in six languages</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <main>
+      <p><a href="../">&larr; Home</a></p>
+      <h1>Hello, World in six languages</h1>
+      <p class="muted">The same program in each language, with its output.</p>
+
+      <!-- Rust -->
+      <section class="window" aria-label="Rust">
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.rs</span></div>
+        <pre><code>fn main() {
+    println!("Hello, World!");
+}</code></pre>
+        <div class="output"><pre><span class="label">Output (rustc, run on Ubuntu)</span>Hello, World!</pre></div>
+      </section>
+
+      <!-- Go -->
+      <section class="window" aria-label="Go">
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.go</span></div>
+        <pre><code>package main
+
+import "fmt"
+
+func main() {
+    fmt.Println("Hello, World!")
+}</code></pre>
+        <div class="output"><pre><span class="label">Output</span>Not captured yet (Go is not installed on this machine)</pre></div>
+      </section>
+
+      <!-- Python -->
+      <section class="window" aria-label="Python">
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.py</span></div>
+        <pre><code>print("Hello, World!")</code></pre>
+        <div class="output"><pre><span class="label">Output (python3, run on Ubuntu)</span>Hello, World!</pre></div>
+      </section>
+
+      <!-- C# -->
+      <section class="window" aria-label="C#">
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Program.cs</span></div>
+        <pre><code>System.Console.WriteLine("Hello, World!");</code></pre>
+        <div class="output"><pre><span class="label">Output</span>Not captured yet (dotnet is not installed on this machine)</pre></div>
+      </section>
+
+      <!-- PowerShell -->
+      <section class="window" aria-label="PowerShell">
+        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.ps1</span></div>
+        <pre><code>Write-Output "Hello, World!"</code></pre>
+        <div class="output"><pre><span class="label">Output (pwsh, run on Ubuntu)</span>Hello, World!</pre></div>
+      </section>
+
+      <p class="note">Test article for the layout. Output is captured by hand from the machine it was run on.</p>
+    </main>
+  </body>
+</html>
