@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Hello, World in Rust, Go, Python, C# and PowerShell.">
+    <meta name="description" content="Hello, World in twelve languages. Now split into two articles.">
     <title>Hello, World in twelve languages</title>
     <link rel="stylesheet" href="../style.css">
   </head>
@@ -11,133 +11,21 @@
     <main>
       <p><a href="../">&larr; Home</a></p>
       <h1>Hello, World in twelve languages</h1>
-      <p class="muted">The same program in each language, with its output.</p>
-
-      <h2><a href="https://www.rust-lang.org/tools/install">Rust</a></h2>
-      <section class="window" aria-label="Rust">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.rs</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>fn main() {
-    println!("Hello, World!");
-}</code></pre>
-        <div class="output"><pre><span class="label">Output (rustc, run on Linux)</span>Hello, World!</pre></div>
-      </section>
-
-      <h2><a href="https://go.dev/doc/install">Go</a></h2>
-      <section class="window" aria-label="Go">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.go</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>package main
-
-import "fmt"
-
-func main() {
-    fmt.Println("Hello, World!")
-}</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <h2><a href="https://www.python.org/downloads/">Python</a></h2>
-      <section class="window" aria-label="Python">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.py</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>print("Hello, World!")</code></pre>
-        <div class="output"><pre><span class="label">Output (python3, run on Linux)</span>Hello, World!</pre></div>
-      </section>
-
-      <h2><a href="https://dotnet.microsoft.com/download">C#</a></h2>
-      <section class="window" aria-label="C#">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Program.cs</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>System.Console.WriteLine("Hello, World!");</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <h2><a href="https://learn.microsoft.com/powershell/scripting/install/installing-powershell">PowerShell</a></h2>
-      <section class="window" aria-label="PowerShell">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.ps1</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>Write-Output "Hello, World!"</code></pre>
-        <div class="output"><pre><span class="label">Output (pwsh, run on Linux)</span>Hello, World!</pre></div>
-      </section>
-
-      <h2><a href="https://www.typescriptlang.org/download/">TypeScript</a></h2>
-      <section class="window" aria-label="TypeScript">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.ts</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>console.log("Hello, World!");</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <h2><a href="https://nodejs.org/en/download">JavaScript</a></h2>
-      <section class="window" aria-label="JavaScript">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.js</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>console.log("Hello, World!");</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <h2><a href="https://gcc.gnu.org/install/">C</a></h2>
-      <section class="window" aria-label="C">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.c</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>#include &lt;stdio.h&gt;
-
-int main(void) {
-    printf("Hello, World!\n");
-    return 0;
-}</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <h2><a href="https://isocpp.org/get-started">C++</a></h2>
-      <section class="window" aria-label="C++">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">main.cpp</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>#include &lt;iostream&gt;
-
-int main() {
-    std::cout &lt;&lt; "Hello, World!" &lt;&lt; std::endl;
-    return 0;
-}</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <h2><a href="https://www.gnu.org/software/bash/">Bash</a></h2>
-      <section class="window" aria-label="Bash">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.sh</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>echo "Hello, World!"</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <h2><a href="https://adoptium.net/installation/">Java</a></h2>
-      <section class="window" aria-label="Java">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Main.java</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>public class Main {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
-}</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <h2><a href="https://www.php.net/manual/en/install.php">PHP</a></h2>
-      <section class="window" aria-label="PHP">
-        <div class="window-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">hello.php</span><button class="copy" type="button">Copy</button></div>
-        <pre><code>&lt;?php
-echo "Hello, World!\n";</code></pre>
-        <div class="output"><pre><span class="label">Output</span>Not captured yet</pre></div>
-      </section>
-
-      <p class="note">Test article for the layout. Output was captured by hand from a Linux machine.</p>
+      <p class="muted">This article has been split in two, and a comparison page has been added.</p>
+      <ul class="posts">
+        <li>
+          <a href="../code-details/">Code and details</a><br>
+          <span class="muted">The code, its output and the size and facts of each language</span>
+        </li>
+        <li>
+          <a href="../usage-ranking/">Usage and ranking</a><br>
+          <span class="muted">How widely the languages are used, and where they rank</span>
+        </li>
+        <li>
+          <a href="../compare/">Compare languages</a><br>
+          <span class="muted">Sort and compare the languages on the properties you choose</span>
+        </li>
+      </ul>
     </main>
-    <script>
-      document.querySelectorAll('.window .copy').forEach(function (button) {
-        button.addEventListener('click', function () {
-          var code = button.closest('.window').querySelector('pre code');
-          var text = code ? code.textContent : '';
-          var done = function () {
-            button.textContent = 'Copied';
-            setTimeout(function () { button.textContent = 'Copy'; }, 1500);
-          };
-          try {
-            navigator.clipboard.writeText(text).then(done, function () {});
-          } catch (e) {
-            // Clipboard not available; leave the button unchanged.
-          }
-        });
-      });
-    </script>
   </body>
 </html>

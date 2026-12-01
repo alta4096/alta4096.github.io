@@ -1,0 +1,56 @@
+<!--
+  Article template.
+
+  To make a new article:
+  1. Copy this file to a new folder at the site root, named after the article:
+       <slug>/index.html        e.g. random-tips/index.html
+  2. Replace every TODO below.
+  3. Add a link to the new folder in the Posts list in ../index.html:
+       <li>
+         <a href="<slug>/">Article title</a><br>
+         <span class="muted">One-line description</span>
+       </li>
+  4. Keep the "../" prefixes: the article sits one folder below the root.
+  This folder starts with "_", so Jekyll does not publish this template.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="TODO: one-sentence summary of the article.">
+    <meta property="og:title" content="TODO: article title">
+    <meta property="og:description" content="TODO: one-sentence summary of the article.">
+    <title>TODO: article title</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <main>
+      <p class="top">
+        <span><a href="../">&larr; Home</a></span>
+        <button id="theme-toggle" class="pill" type="button">Dark mode</button>
+      </p>
+
+      <h1>TODO: article title</h1>
+      <p class="muted">
+        <time datetime="YYYY-MM-DD">TODO: Month D, YYYY</time>
+      </p>
+      <p class="muted">TODO: short standfirst, one or two sentences on what the reader gets.</p>
+
+      <h2>TODO: first section</h2>
+      <p>TODO: body text.</p>
+
+      <!-- Code sample in a window: copy the markup from ../hello-world/index.html -->
+
+      <h2>TODO: next section</h2>
+      <p>TODO: body text.</p>
+
+      <p class="note">TODO: sources, caveats or a last-updated date (optional).</p>
+    </main>
+
+    <script src="../js/site.js"></script>
+    <script>
+      Site.init('article', null);
+    </script>
+  </body>
+</html>

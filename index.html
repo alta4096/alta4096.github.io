@@ -4,20 +4,48 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Notes and tests, in several languages.">
-    <title>1st</title>
+    <meta property="og:title" content="Random tips, bits and pieces">
+    <meta property="og:description" content="Notes and tests, in several languages.">
+    <meta property="og:url" content="https://alta4096.github.io/">
+    <meta property="og:type" content="website">
+    <title>Random tips, bits and pieces</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <main>
-      <p class="muted">Another blog from Internet</p>
+      <p class="top">
+        <span><a href="./"><strong>Alta4096</strong></a></span>
+        <button id="theme-toggle" class="pill" type="button">Dark mode</button>
+      </p>
+      <p class="muted">Another blog from the Internet</p>
 
       <h2>Posts</h2>
       <ul class="posts">
         <li>
-          <a href="hello-world/">Hello, World in twelve languages</a><br>
-          <span class="muted">Rust, Go, Python, C#, PowerShell, TypeScript, JavaScript, C, C++, Bash, Java, PHP</span>
+          <a href="code-details/">Code and details</a><br>
+          <time class="muted" datetime="2026-11-27">Nov 27, 2026</time><br>
+          <span class="muted">Hello, World in twelve languages, with the code, its output and the size and facts of each</span>
+        </li>
+        <li>
+          <a href="usage-ranking/">Usage and ranking</a><br>
+          <time class="muted" datetime="2026-11-27">Nov 27, 2026</time><br>
+          <span class="muted">How widely the same twelve languages are used, and where they rank across five sources</span>
+        </li>
+        <li>
+          <a href="compare/">Compare languages</a><br>
+          <time class="muted" datetime="2026-11-27">Nov 27, 2026</time><br>
+          <span class="muted">Pick the properties to compare and sort the twelve languages by any of them</span>
         </li>
       </ul>
     </main>
+
+    <footer class="muted">
+      <p><a href="https://github.com/alta4096">GitHub</a></p>
+    </footer>
+
+    <script src="js/site.js"></script>
+    <script>
+      Site.init('home', null);
+    </script>
   </body>
 </html>

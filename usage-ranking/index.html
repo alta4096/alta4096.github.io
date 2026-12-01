@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How widely twelve programming languages are used, and where they rank across five sources.">
+    <title>Usage and ranking</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <main>
+      <p class="top">
+        <span><a href="../">&larr; Home</a> · <a href="../code-details/">Code and details</a> · <a href="../compare/">Compare</a></span>
+        <button id="theme-toggle" class="pill" type="button">Dark mode</button>
+      </p>
+      <h1>Usage and ranking</h1>
+      <p class="muted">How widely twelve languages are used, and where they rank. Open Usage or Ranking under each language.</p>
+
+      <div id="content-body"></div>
+
+      <p class="note" id="sources-note"></p>
+    </main>
+
+    <script src="../data/languages.js"></script>
+    <script src="../data/usage-data.js"></script>
+    <script src="../js/site.js"></script>
+    <script>
+      Site.init('usage-ranking', document.getElementById('sources-note'));
+    </script>
+  </body>
+</html>

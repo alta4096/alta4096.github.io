@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Hello, World in twelve languages, with the code, its output and the details of each.">
+    <title>Code and details</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <main>
+      <p class="top">
+        <span><a href="../">&larr; Home</a> · <a href="../usage-ranking/">Usage and ranking</a> · <a href="../compare/">Compare</a></span>
+        <button id="theme-toggle" class="pill" type="button">Dark mode</button>
+      </p>
+      <h1>Code and details</h1>
+      <p class="muted">The same program in each language, with its output. Open Details under each one for the size and facts.</p>
+
+      <div id="content-body"></div>
+
+      <p class="note">Output was captured by hand from a Linux machine. Output shown as "Not captured yet" has not been run.</p>
+    </main>
+
+    <script src="../data/languages.js"></script>
+    <script src="../js/site.js"></script>
+    <script>
+      Site.init('code-details', null);
+    </script>
+  </body>
+</html>

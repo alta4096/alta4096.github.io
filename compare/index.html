@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Compare twelve programming languages on the properties you choose.">
+    <title>Compare languages</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <main>
+      <p class="top">
+        <span><a href="../">&larr; Home</a> · <a href="../usage-ranking/">Usage and ranking</a> · <a href="../code-details/">Code and details</a></span>
+        <button id="theme-toggle" class="pill" type="button">Dark mode</button>
+      </p>
+      <h1>Compare languages</h1>
+      <p class="muted">Tick the properties to show. Click a column heading to sort; click it again to reverse.</p>
+
+      <div id="content-body"></div>
+
+      <p class="note">Facts and code size come from the articles. Usage and rank figures are the dated snapshots from the sources listed on the usage and ranking page. "—" means not listed in that source.</p>
+    </main>
+
+    <script src="../data/languages.js"></script>
+    <script src="../data/usage-data.js"></script>
+    <script src="../js/site.js"></script>
+    <script>
+      Site.init('compare', null);
+    </script>
+  </body>
+</html>
